@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cobrain Holdings Sdn. Bhd. | Mechanical &amp; Electrical Engineering Contractor, Malaysia</title>
+<meta name="description" content="Cobrain Holdings Sdn. Bhd. is a CIDB G7 registered mechanical and electrical (M&amp;E) engineering contractor based in Petaling Jaya, Selangor, delivering M&amp;E, building and civil works since 1985.">
+<link rel="canonical" href="https://cobrain.com.my/">
+<meta property="og:title" content="Cobrain Holdings Sdn. Bhd.">
+<meta property="og:description" content="CIDB G7 mechanical &amp; electrical engineering contractor in Malaysia since 1985.">
+<meta property="og:url" content="https://cobrain.com.my/">
+<meta name="theme-color" content="#0b2545">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230b2545'/%3E%3Cpath d='M36 8 20 36h12l-4 20 16-28H32z' fill='%23f2a900'/%3E%3C/svg%3E">
+<style>
+  :root {
+    --navy: #0b2545; --navy-2: #13315c; --amber: #f2a900; --ink: #1d2330; --muted: #5b6475;
+    --line: #e3e7ee; --bg: #f6f8fb; --max: 1120px;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; color: var(--ink); line-height: 1.6; background: #fff; }
+  a { color: var(--navy-2); }
+  .wrap { max-width: var(--max); margin: 0 auto; padding: 0 24px; }
+  .skip { position: absolute; left: -999px; }
+  .skip:focus { left: 16px; top: 16px; background: #fff; padding: 8px 12px; z-index: 10; }
+
+  header { position: sticky; top: 0; z-index: 5; background: rgba(255,255,255,.96); border-bottom: 1px solid var(--line); backdrop-filter: blur(6px); }
+  .bar { display: flex; align-items: center; justify-content: space-between; height: 68px; }
+  .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--navy); font-weight: 800; letter-spacing: .02em; }
+  .brand svg { width: 36px; height: 36px; }
+  .brand small { display: block; font-weight: 500; font-size: .72rem; color: var(--muted); letter-spacing: .04em; }
+  nav ul { list-style: none; display: flex; gap: 26px; margin: 0; padding: 0; }
+  nav a { text-decoration: none; color: var(--ink); font-weight: 500; font-size: .95rem; }
+  nav a:hover, nav a:focus-visible { color: var(--navy-2); text-decoration: underline; text-underline-offset: 4px; }
+
+  .hero { background: linear-gradient(135deg, var(--navy) 0%, var(--navy-2) 100%); color: #fff; padding: 96px 0 88px; position: relative; overflow: hidden; }
+  .hero::after { content: ""; position: absolute; inset: 0; background-image: linear-gradient(rgba(255,255,255,.05) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.05) 1px, transparent 1px); background-size: 40px 40px; pointer-events: none; }
+  .hero .wrap { position: relative; z-index: 1; }
+  .eyebrow { display: inline-block; color: var(--amber); font-weight: 700; letter-spacing: .12em; text-transform: uppercase; font-size: .8rem; margin-bottom: 14px; }
+  .hero h1 { font-size: clamp(2rem, 4.6vw, 3.3rem); line-height: 1.15; margin: 0 0 18px; max-width: 800px; }
+  .hero p { font-size: 1.15rem; color: #d7e0ee; max-width: 680px; margin: 0 0 32px; }
+  .btn { display: inline-block; padding: 13px 24px; border-radius: 6px; font-weight: 600; text-decoration: none; }
+  .btn-primary { background: var(--amber); color: var(--navy); }
+  .btn-ghost { border: 1px solid rgba(255,255,255,.5); color: #fff; margin-left: 10px; }
+  .btn:hover { filter: brightness(1.06); }
+
+  .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0; background: #fff; border: 1px solid var(--line); border-radius: 10px; margin-top: -44px; position: relative; z-index: 2; box-shadow: 0 10px 30px rgba(11,37,69,.08); }
+  .stat { padding: 24px; text-align: center; border-right: 1px solid var(--line); }
+  .stat:last-child { border-right: 0; }
+  .stat b { display: block; font-size: 1.7rem; color: var(--navy); }
+  .stat span { color: var(--muted); font-size: .9rem; }
+
+  section { padding: 84px 0; }
+  section.alt { background: var(--bg); }
+  h2 { font-size: clamp(1.6rem, 3vw, 2.2rem); color: var(--navy); margin: 0 0 12px; }
+  .lead { color: var(--muted); max-width: 720px; margin: 0 0 40px; font-size: 1.05rem; }
+
+  .about { display: grid; grid-template-columns: 1.2fr 1fr; gap: 48px; align-items: start; }
+  .about ul { padding-left: 20px; margin: 0; }
+  .about li { margin-bottom: 8px; }
+  .card { background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: 28px; }
+
+  .grid3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+  .svc .ico { width: 48px; height: 48px; border-radius: 10px; background: rgba(242,169,0,.15); display: grid; place-items: center; margin-bottom: 16px; }
+  .svc .ico svg { width: 26px; height: 26px; stroke: var(--navy); fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+  .svc h3 { margin: 0 0 8px; color: var(--navy); font-size: 1.15rem; }
+  .svc p { margin: 0 0 12px; color: var(--muted); }
+  .svc ul { margin: 0; padding-left: 18px; color: var(--ink); font-size: .95rem; }
+
+  .creds { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+  .cred { border-left: 4px solid var(--amber); background: #fff; padding: 20px 22px; border-radius: 0 8px 8px 0; border-top: 1px solid var(--line); border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+  .cred b { display: block; color: var(--navy); font-size: 1.05rem; margin-bottom: 4px; }
+  .cred span { color: var(--muted); font-size: .92rem; }
+
+  .proj { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; }
+  .proj .card h3 { margin: 6px 0 8px; color: var(--navy); }
+  .tag { display: inline-block; font-size: .75rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--navy-2); background: #e8eef8; padding: 3px 10px; border-radius: 99px; }
+  .proj p { margin: 0; color: var(--muted); }
+
+  .contact { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; }
+  .contact dl { margin: 0; }
+  .contact dt { font-weight: 700; color: var(--navy); margin-top: 18px; }
+  .contact dt:first-child { margin-top: 0; }
+  .contact dd { margin: 4px 0 0; color: var(--ink); }
+  .map { border: 0; width: 100%; height: 100%; min-height: 300px; border-radius: 10px; }
+
+  footer { background: var(--navy); color: #b9c6da; padding: 36px 0; font-size: .9rem; }
+  footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+  footer a { color: #fff; }
+
+  @media (max-width: 900px) {
+    nav ul { gap: 16px; }
+    .stats, .creds { grid-template-columns: repeat(2, 1fr); }
+    .stat:nth-child(2) { border-right: 0; }
+    .stat:nth-child(-n+2) { border-bottom: 1px solid var(--line); }
+    .about, .contact, .proj { grid-template-columns: 1fr; }
+    .grid3 { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 640px) {
+    nav { display: none; }
+    .hero { padding: 72px 0 80px; }
+    .btn-ghost { margin: 12px 0 0; }
+    section { padding: 64px 0; }
+  }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="#top" aria-label="Cobrain Holdings home">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="12" fill="#0b2545"/><path d="M36 8 20 36h12l-4 20 16-28H32z" fill="#f2a900"/></svg>
+      <span>COBRAIN HOLDINGS<small>SDN. BHD. · 198501012359 (144813-H)</small></span>
+    </a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#credentials">Credentials</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div class="hero" id="top">
+    <div class="wrap">
+      <span class="eyebrow">Mechanical &amp; Electrical Engineering · Malaysia</span>
+      <h1>Reliable M&amp;E engineering for buildings that work.</h1>
+      <p>Cobrain Holdings is a CIDB Grade G7 contractor based in Petaling Jaya, Selangor. We deliver mechanical and electrical installations, as well as building and civil works, for commercial, institutional and government projects.</p>
+      <a class="btn btn-primary" href="#contact">Talk to us</a>
+      <a class="btn btn-ghost" href="#services">Our services</a>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <div class="stats" role="list">
+      <div class="stat" role="listitem"><b>1985</b><span>Incorporated</span></div>
+      <div class="stat" role="listitem"><b>G7</b><span>CIDB grade</span></div>
+      <div class="stat" role="listitem"><b>Since 1999</b><span>CIDB registered</span></div>
+      <div class="stat" role="listitem"><b>B · CE · M&amp;E</b><span>CIDB categories</span></div>
+    </div>
+  </div>
+
+  <section id="about">
+    <div class="wrap about">
+      <div>
+        <h2>About Cobrain</h2>
+        <p class="lead">Founded in 1985, Cobrain Holdings Sdn. Bhd. has grown with Malaysia's built environment. It began in electrical engineering works and now covers the full mechanical and electrical scope of modern buildings.</p>
+        <p>We work as an M&amp;E contractor and subcontractor alongside developers, main contractors and consultants. We take projects from installation and testing through to commissioning and handover, in line with Malaysian standards and regulatory requirements.</p>
+      </div>
+      <div class="card">
+        <h3 style="margin-top:0;color:var(--navy)">What clients get</h3>
+        <ul>
+          <li>One accountable team for mechanical and electrical packages</li>
+          <li>Highest CIDB grade (G7): no limit on tender value</li>
+          <li>Four decades of local project experience</li>
+          <li>Work delivered to Malaysian standards, safety and quality practices</li>
+          <li>Based in the Klang Valley, serving Selangor and beyond</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="services" class="alt">
+    <div class="wrap">
+      <h2>Our services</h2>
+      <p class="lead">Complete M&amp;E capability, supported by in-house building and civil works.</p>
+      <div class="grid3">
+        <div class="card svc">
+          <div class="ico"><svg viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></div>
+          <h3>Electrical engineering</h3>
+          <p>Power distribution and electrical installations for buildings and infrastructure.</p>
+          <ul>
+            <li>HV/LV switchgear and distribution</li>
+            <li>Power, lighting and earthing</li>
+            <li>Extra-low-voltage and building systems</li>
+          </ul>
+        </div>
+        <div class="card svc">
+          <div class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg></div>
+          <h3>Mechanical engineering</h3>
+          <p>Building services that keep facilities comfortable, safe and running.</p>
+          <ul>
+            <li>Air-conditioning and mechanical ventilation (ACMV)</li>
+            <li>Plumbing and sanitary systems</li>
+            <li>Fire protection services</li>
+          </ul>
+        </div>
+        <div class="card svc">
+          <div class="ico"><svg viewBox="0 0 24 24"><path d="M3 21h18M5 21V8l7-5 7 5v13M9 21v-6h6v6"/></svg></div>
+          <h3>Building &amp; civil works</h3>
+          <p>Construction support that integrates cleanly with our M&amp;E scope.</p>
+          <ul>
+            <li>Building construction and renovation</li>
+            <li>Civil and infrastructure works</li>
+            <li>Testing, commissioning and handover</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="credentials">
+    <div class="wrap">
+      <h2>Credentials</h2>
+      <p class="lead">We're registered with the Construction Industry Development Board Malaysia (CIDB) and hold the certificates required for public and private sector work.</p>
+      <div class="creds">
+        <div class="cred"><b>CIDB Grade G7</b><span>Building, Civil Engineering, and Mechanical &amp; Electrical categories</span></div>
+        <div class="cred"><b>PPK</b><span>Contractor Registration Certificate (Perakuan Pendaftaran Kontraktor)</span></div>
+        <div class="cred"><b>SPKK</b><span>Government Contractor Certificate (Sijil Perolehan Kerja Kerajaan)</span></div>
+        <div class="cred"><b>STB</b><span>Bumiputera Status Certificate (Sijil Taraf Bumiputera)</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects" class="alt">
+    <div class="wrap">
+      <h2>Selected projects</h2>
+      <p class="lead">A sample of the M&amp;E work we've delivered.</p>
+      <div class="proj">
+        <div class="card">
+          <span class="tag">Mechanical &amp; Electrical · Kuala Lumpur</span>
+          <h3>Bank Rakyat Headquarters</h3>
+          <p>M&amp;E works subcontract for the new headquarters building in Kuala Lumpur. Completed in 2014.</p>
+        </div>
+        <div class="card">
+          <span class="tag">Mechanical &amp; Electrical · Putrajaya</span>
+          <h3>Government buildings, Precinct 4</h3>
+          <p>M&amp;E works for government office buildings at Lot 4G1 &amp; 4G2, Precinct 4, Putrajaya.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap contact">
+      <div>
+        <h2>Contact us</h2>
+        <p class="lead">Planning a project or looking for an M&amp;E partner? Get in touch.</p>
+        <dl>
+          <dt>Office</dt>
+          <dd>Cobrain Holdings Sdn. Bhd.<br>No. 3, Jalan 241, Seksyen 51A<br>46100 Petaling Jaya, Selangor, Malaysia</dd>
+          <dt>Directions</dt>
+          <dd><a href="https://www.google.com/maps/search/?api=1&amp;query=No.+3+Jalan+241+Seksyen+51A+46100+Petaling+Jaya+Selangor" rel="noopener" target="_blank">Open in Google Maps</a></dd>
+        </dl>
+      </div>
+      <iframe class="map" title="Map of Cobrain Holdings office, Seksyen 51A, Petaling Jaya" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+        src="https://maps.google.com/maps?q=Jalan%20241%2C%20Seksyen%2051A%2C%2046100%20Petaling%20Jaya&amp;z=15&amp;output=embed"></iframe>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© <span id="y">2026</span> Cobrain Holdings Sdn. Bhd. (198501012359 / 144813-H). All rights reserved.</span>
+    <span>CIDB G7 · Mechanical &amp; Electrical Engineering Contractor</span>
+  </div>
+</footer>
+<script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+</body>
+</html>
